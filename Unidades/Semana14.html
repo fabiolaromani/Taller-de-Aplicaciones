@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 14 - Taller de Aplicaciones</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/semana-taller.css">
+
+    <!-- FontAwesome Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="dashboard-layout">
+
+    <!-- ================= BARRA LATERAL (SIDEBAR) ================= -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <a href="../index.html" class="sidebar-brand">
+                <div class="logo-box">
+                    <img src="../Imagenes/Upla.png" alt="Logo UPLA">
+                </div>
+                <div class="brand-info">
+                    <strong>UPLA</strong>
+                    <span>Ingeniería de Sistemas</span>
+                </div>
+            </a>
+
+            <div class="sidebar-user">
+                <div class="user-avatar-initials">
+                    <span>FR</span>
+                </div>
+                <div class="user-details">
+                    <strong>Fabiola Romani</strong>
+                    <span>U00058J</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="Unidades.html" class="menu-item">
+                    <i class="fa-solid fa-border-all"></i>
+                    <span>Vista general</span>
+                </a>
+                <a href="Unidades.html#unidad1" class="menu-item">
+                    <i class="fa-solid fa-1"></i>
+                    <span>Unidad uno</span>
+                </a>
+                <a href="Unidades.html#unidad2" class="menu-item active">
+                    <i class="fa-solid fa-2"></i>
+                    <span>Unidad dos</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="Unidades.html#unidad2" class="logout-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Volver a Unidad dos</span>
+            </a>
+        </div>
+    </aside>
+
+
+    <!-- ================= CONTENIDO PRINCIPAL ================= -->
+    <main class="main-panel">
+
+        <!-- Header superior -->
+        <header class="panel-header">
+            <div class="header-left">
+                <span class="tag-sub">TALLER DE APLICACIONES / UNIDAD 2</span>
+                <h1>Semana 14 — Integración de React con Spring Boot</h1>
+            </div>
+            <a href="Unidades.html#unidad2" class="btn-back-header">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Volver</span>
+            </a>
+        </header>
+
+        <!-- Banner resumido de la Actividad -->
+        <section class="activity-banner">
+            <div class="activity-info">
+                <div class="activity-icon">
+                    <i class="fa-solid fa-code-merge"></i>
+                </div>
+                <div>
+                    <h2>Integración del frontend con el backend de la plataforma</h2>
+                    <p>Registro visual de la conexión entre React y Spring Boot, junto con la implementación de operaciones CRUD desde la interfaz frontend para gestionar la información de la plataforma académica.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= GRILLA DE ENTREGAS / TRABAJOS ================= -->
+        <section class="deliverables-section">
+            <div class="section-title">
+                <h3>Procesos y evidencias de la Semana 14</h3>
+                <span class="badge-count">2 Entregables</span>
+            </div>
+
+            <div class="grid-deliverables">
+
+                <!-- EVIDENCIA 01 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>01 — Integración de React con Spring Boot</h4>
+                    <p>Conexión entre el frontend desarrollado con React y el backend construido con Spring Boot para intercambiar información mediante servicios API REST.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 14/S06-T1-react-springboot.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 14/S06-T1-react-springboot.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 02 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>02 — Operaciones CRUD desde React</h4>
+                    <p>Implementación de las operaciones de creación, consulta, actualización y eliminación de registros desde la interfaz de usuario de la plataforma académica.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 14/S06-T2-crud-react.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 14/S06-T2-crud-react.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pie de página -->
+        <footer class="main-footer">
+            <span>FABIOLA ROMANI © 2026</span>
+            <span>INGENIERÍA DE SISTEMAS Y COMPUTACIÓN — UPLA</span>
+        </footer>
+
+    </main>
+
+
+    <!-- ================= MODAL VISOR DE IMÁGENES ================= -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-controls">
+            <button class="modal-btn" onclick="zoomIn()" title="Aumentar Zoom">
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+            <button class="modal-btn" onclick="zoomOut()" title="Reducir Zoom">
+                <i class="fa-solid fa-magnifying-glass-minus"></i>
+            </button>
+            <button class="modal-btn" onclick="resetZoom()" title="Restablecer">
+                <i class="fa-solid fa-rotate-left"></i>
+            </button>
+            <button class="modal-btn close-btn" onclick="closeImageModal()" title="Cerrar (Esc)">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="modal-img-container" onclick="closeImageModal()">
+            <img id="modalImg" src="" alt="Vista previa" onclick="event.stopPropagation()">
+        </div>
+    </div>
+
+    <!-- Scripts del portafolio -->
+    <script src="../js/viewer.js"></script>
+    <script src="../js/chatbot.js"></script>
+
+</body>
+</html>

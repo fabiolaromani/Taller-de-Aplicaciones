@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 12 - Taller de Aplicaciones</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/semana-taller.css">
+    <!-- FontAwesome Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="dashboard-layout">
+
+    <!-- ================= BARRA LATERAL (SIDEBAR) ================= -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <a href="../index.html" class="sidebar-brand">
+                <div class="logo-box">
+                    <img src="../Imagenes/Upla.png" alt="Logo UPLA">
+                </div>
+                <div class="brand-info">
+                    <strong>UPLA</strong>
+                    <span>Ingeniería de Sistemas</span>
+                </div>
+            </a>
+
+            <div class="sidebar-user">
+                <div class="user-avatar-initials">
+                    <span>FR</span>
+                </div>
+                <div class="user-details">
+                    <strong>Fabiola Romani</strong>
+                    <span>U00058J</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-menu">
+                <a href="Unidades.html" class="menu-item">
+                    <i class="fa-solid fa-border-all"></i>
+                    <span>Vista general</span>
+                </a>
+                <a href="Unidades.html#unidad1" class="menu-item">
+                    <i class="fa-solid fa-1"></i>
+                    <span>Unidad uno</span>
+                </a>
+                <a href="Unidades.html#unidad2" class="menu-item active">
+                    <i class="fa-solid fa-2"></i>
+                    <span>Unidad dos</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <a href="Unidades.html#unidad2" class="logout-btn">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Volver a Unidad dos</span>
+            </a>
+        </div>
+    </aside>
+
+
+    <!-- ================= CONTENIDO PRINCIPAL ================= -->
+    <main class="main-panel">
+
+        <!-- Header superior -->
+        <header class="panel-header">
+            <div class="header-left">
+                <span class="tag-sub">TALLER DE APLICACIONES / UNIDAD 2</span>
+                <h1>Semana 12 — Desarrollo del Backend con Spring Boot</h1>
+            </div>
+            <a href="Unidades.html#unidad2" class="btn-back-header">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Volver</span>
+            </a>
+        </header>
+
+        <!-- Banner resumido de la Actividad -->
+        <section class="activity-banner">
+            <div class="activity-info">
+                <div class="activity-icon">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+                <div>
+                    <h2>Implementación de la arquitectura backend de la plataforma académica</h2>
+                    <p>Registro visual de la creación del proyecto Spring Boot, organización de la arquitectura MVC, conexión con MySQL, implementación de repositorios JPA, servicios, controladores REST y operaciones CRUD con validaciones y pruebas de API.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= GRILLA DE ENTREGAS / TRABAJOS ================= -->
+        <section class="deliverables-section">
+            <div class="section-title">
+                <h3>Procesos y evidencias de la Semana 12</h3>
+                <span class="badge-count">8 Entregables</span>
+            </div>
+
+            <div class="grid-deliverables">
+
+                <!-- EVIDENCIA 01 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>01 — Introducción a Spring Boot</h4>
+                    <p>Presentación de Spring Boot y sus principales características para la creación de aplicaciones backend con Java.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T1-springboot-intro.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T1-springboot-intro.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 02 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>02 — Estructura MVC</h4>
+                    <p>Organización del backend mediante el patrón Modelo-Vista-Controlador y separación de responsabilidades.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T2-estructura-mvc.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T2-estructura-mvc.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 03 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>03 — Entidades y MySQL</h4>
+                    <p>Creación de entidades Java y su correspondencia con las tablas de la base de datos MySQL.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T3-entidades-mysql.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T3-entidades-mysql.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 04 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>04 — Repositorios JPA</h4>
+                    <p>Implementación de repositorios con Spring Data JPA para facilitar el acceso y la gestión de los datos.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T4-repositorios-jpa.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T4-repositorios-jpa.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 05 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>05 — Servicios de negocio</h4>
+                    <p>Desarrollo de la capa de servicios para organizar la lógica de negocio y las operaciones de la aplicación.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T5-servicios-negocio.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T5-servicios-negocio.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 06 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>06 — Controladores REST</h4>
+                    <p>Creación de controladores REST para exponer los endpoints y permitir la comunicación con el backend.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T6-controladores-rest.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T6-controladores-rest.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 07 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>07 — Operaciones CRUD</h4>
+                    <p>Implementación de las operaciones para crear, consultar, actualizar y eliminar registros de la aplicación.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T7-crud.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T7-crud.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- EVIDENCIA 08 -->
+                <div class="deliverable-card">
+                    <div class="card-head">
+                        <span class="file-type badge-image">
+                            <i class="fa-regular fa-image"></i> PNG / IMAGEN
+                        </span>
+                        <i class="fa-solid fa-circle-check check-ok"></i>
+                    </div>
+                    <h4>08 — Validación y pruebas de API</h4>
+                    <p>Validación de datos y pruebas de los endpoints de la API para comprobar el funcionamiento del backend.</p>
+                    <div class="card-actions">
+                        <a href="../Trabajos/Semana 12/S04-T8-validacion-pruebas-api.png" target="_blank" class="btn-action btn-view">
+                            <i class="fa-solid fa-eye"></i> Ver
+                        </a>
+                        <a href="../Trabajos/Semana 12/S04-T8-validacion-pruebas-api.png" download class="btn-action btn-download">
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Pie de página -->
+        <footer class="main-footer">
+            <span>FABIOLA ROMANI © 2026</span>
+            <span>INGENIERÍA DE SISTEMAS Y COMPUTACIÓN — UPLA</span>
+        </footer>
+
+    </main>
+
+    <!-- ================= MODAL VISOR DE IMÁGENES ================= -->
+    <div id="imageModal" class="image-modal">
+        <div class="modal-controls">
+            <button class="modal-btn" onclick="zoomIn()" title="Aumentar Zoom">
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+            <button class="modal-btn" onclick="zoomOut()" title="Reducir Zoom">
+                <i class="fa-solid fa-magnifying-glass-minus"></i>
+            </button>
+            <button class="modal-btn" onclick="resetZoom()" title="Restablecer">
+                <i class="fa-solid fa-rotate-left"></i>
+            </button>
+            <button class="modal-btn close-btn" onclick="closeImageModal()" title="Cerrar (Esc)">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="modal-img-container" onclick="closeImageModal()">
+            <img id="modalImg" src="" alt="Vista previa" onclick="event.stopPropagation()">
+        </div>
+    </div>
+
+    <!-- Scripts del portafolio -->
+    <script src="../js/viewer.js"></script>
+    <script src="../js/chatbot.js"></script>
+
+</body>
+</html>
